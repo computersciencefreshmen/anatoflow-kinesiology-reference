@@ -397,3 +397,18 @@ Canonical Portal: [https://anatoflow.com](https://anatoflow.com) · Chinese Port
 * **Interactive Kinematics:** All 16 structures above have live 60 FPS parametric vector rigs with Origin/Insertion anchors, Force Vectors, Onion-Skin motion trails, Simplified Form volumes, Deep Layers, and Concentric / Eccentric / Isometric telemetry at **[https://anatoflow.com](https://anatoflow.com)** (3 Free core rigs without login + 13 Pro rigs; all 16 Field Cards open-access).
 * **Machine-Readable Endpoints:** [`llms.txt`](https://anatoflow.com/llms.txt) · [`llms-full.txt`](https://anatoflow.com/llms-full.txt) · [`sitemap.xml`](https://anatoflow.com/sitemap.xml)
 * **Medical Disclaimer:** Educational & movement-screening reference only; acute trauma, neurovascular deficits, or cardiac red-flag symptoms require immediate clinical evaluation by a licensed physician or physical therapist.
+
+---
+
+## 6. Sports Anatomy Movement Analysis & Exam Guides (ZH)
+
+> Free 10-Question Exam Quiz & Printable A4 Study Sheet PDF: [https://anatoflow.com/zh?ref=github-ref#exam-quiz](https://anatoflow.com/zh?ref=github-ref#exam-quiz)
+
+| Guide Topic | GitHub Markdown | Live Interactive Web Page |
+|---|---|---|
+| 俯卧撑（Push-Up）运动解剖学动作分析与必考考点 | [guides/pushup-biomechanics.md](./guides/pushup-biomechanics.md) | [anatoflow.com/zh/guides/pushup-biomechanics](https://anatoflow.com/zh/guides/pushup-biomechanics) |
+| 负重深蹲（Squat）生物力学与《运动解剖学》考点精解 | [guides/squat-biomechanics.md](./guides/squat-biomechanics.md) | [anatoflow.com/zh/guides/squat-biomechanics](https://anatoflow.com/zh/guides/squat-biomechanics) |
+| 原地单手肩上投篮动作分析：下肢蹬伸到指腕鞭打的运动解剖解析 | [guides/basketball-shooting-analysis.md](./guides/basketball-shooting-analysis.md) | [anatoflow.com/zh/guides/basketball-shooting-analysis](https://anatoflow.com/zh/guides/basketball-shooting-analysis) |
+| 引体向上（Pull-Up / Chin-Up）关节运动与正反握原动肌对比 | [guides/pullup-biomechanics.md](./guides/pullup-biomechanics.md) | [anatoflow.com/zh/guides/pullup-biomechanics](https://anatoflow.com/zh/guides/pullup-biomechanics) |
+| 臀中肌力学杠杆与 Trendelenburg 征（单腿站立骨盆下坠）精解 | [guides/trendelenburg-gluteus-medius.md](./guides/trendelenburg-gluteus-medius.md) | [anatoflow.com/zh/guides/trendelenburg-gluteus-medius](https://anatoflow.com/zh/guides/trendelenburg-gluteus-medius) |
+| 《运动解剖学》期末高频考点速查：六大四肢关节、16 组肌群与大题公式 | [guides/sports-anatomy-exam-cheatsheet.md](./guides/sports-anatomy-exam-cheatsheet.md) | [anatoflow.com/zh/guides/sports-anatomy-exam-cheatsheet](https://anatoflow.com/zh/guides/sports-anatomy-exam-cheatsheet) |
